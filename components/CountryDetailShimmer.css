@@ -1,0 +1,25 @@
+.shimmer-country {
+  height: 250px;
+}
+
+.shimmer-country-image {
+  width: 380px;
+  height: 230px;
+  background-color: #ccc;
+}
+
+.shimmer-country-button {
+  background-color: #ccc;
+}
+
+.shimmer-country-heading {
+  width: 340px;
+  height: 40px;
+  margin-block: 20px;
+  background-color: #ccc;
+}
+.shimmer-country-item {
+  width: 200px;
+  height: 20px;
+  background-color: #ccc;
+}
